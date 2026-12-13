@@ -12,9 +12,9 @@ The work consists of two Kaggle notebooks that are run in order.
    A pixel-level Random Forest (Pixel RF) detects brown spots on the banana peel. It is evaluated with leave-one-image-out validation on 20 manually annotated images and compared with five methods: Global Otsu, Local Otsu, Adaptive Mean, Adaptive Gaussian, and Fuzzy C-Means. The parameters of the comparison methods are chosen with a grid search inside the notebook. The trained Pixel RF is saved as `rf_brown_spot_final.joblib`.
 
 2. **Ripeness classification** (`notebooks/02_ripeness_classification.ipynb`)
-   Each image is enhanced with CLAHE and the banana is segmented with K-Means clustering. The Pixel RF is used to compute the Brown Spot Ratio (BSR). In total, 34 features are extracted: 18 color statistics (RGB, HSV, and CIELAB), the BSR, and 15 GLCM texture features. A correlation filter and RFECV reduce them to 12 features. The final model is a soft voting ensemble of Extra Trees and SVM trained with SMOTE, which classifies four classes: unripe, ripe, overripe, and rotten.
+   The banana is segmented with K-Means clustering. CLAHE is applied only to the input of the Pixel RF, which computes the Brown Spot Ratio (BSR); the color and texture features are computed from the original image. In total, 34 features are extracted: 18 color statistics (RGB, HSV, and CIELAB), the BSR, and 15 GLCM texture features. A correlation filter and RFECV reduce them to 12 features. The final model is a soft voting ensemble of Extra Trees and SVM trained with SMOTE, which classifies four classes: unripe, ripe, overripe, and rotten.
 
-All random seeds are fixed, so re-running the notebooks gives the same results, except for the time measurements.
+All random seeds are fixed, so re-running the notebooks with the package versions in requirements.txt should give the same results, except for the time measurements.
 
 ## Repository structure
 
