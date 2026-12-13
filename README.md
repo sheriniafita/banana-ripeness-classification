@@ -2,7 +2,7 @@
 
 Code and data for the article:
 
-> Sherinia Fita Uswatun Fariha, Umi Salamah, and Muhammad Fahmy Nadhif, "Classification of Banana Ripeness Levels Based on Color, Brown Spot, and Peel Texture Features Using an Ensemble Voting Method," *International Journal of Advances in Data and Information Systems* (submitted).
+> Classification of Banana Ripeness Levels Based on Color, Brown Spot, and Peel Texture Features Using an Ensemble Voting Method.
 
 ## Overview
 
