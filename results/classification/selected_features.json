@@ -1,0 +1,38 @@
+{
+  "filter_selector": "LightGBM",
+  "rfecv_selector": "LightGBM",
+  "features_after_filter": [
+    "R_mean",
+    "R_std",
+    "B_mean",
+    "B_std",
+    "H_mean",
+    "H_std",
+    "S_mean",
+    "S_std",
+    "a_mean",
+    "a_std",
+    "b_mean",
+    "b_std",
+    "bsr",
+    "correlation_d1",
+    "contrast_d3",
+    "homogeneity_d3",
+    "energy_d3",
+    "correlation_d3"
+  ],
+  "selected_features": [
+    "R_std",
+    "B_std",
+    "H_mean",
+    "H_std",
+    "S_std",
+    "a_mean",
+    "a_std",
+    "b_mean",
+    "b_std",
+    "bsr",
+    "homogeneity_d3",
+    "energy_d3"
+  ]
+}

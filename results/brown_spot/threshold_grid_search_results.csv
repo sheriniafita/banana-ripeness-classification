@@ -1,0 +1,84 @@
+method,parameter,criterion,score
+Local Otsu,block=41,mean IoU,0.34312300867757795
+Local Otsu,block=51,mean IoU,0.3517800444623172
+Local Otsu,block=61,mean IoU,0.34616343288986373
+Local Otsu,block=71,mean IoU,0.3497440597016013
+Local Otsu,block=81,mean IoU,0.34001328640132533
+Adaptive Mean,"block=15, C=1",ANOVA F,65.1967598394667
+Adaptive Mean,"block=15, C=2",ANOVA F,67.83537729577978
+Adaptive Mean,"block=15, C=3",ANOVA F,68.46227112729437
+Adaptive Mean,"block=15, C=4",ANOVA F,68.42356270136959
+Adaptive Mean,"block=15, C=5",ANOVA F,68.0738276316605
+Adaptive Mean,"block=19, C=1",ANOVA F,67.48849807695451
+Adaptive Mean,"block=19, C=2",ANOVA F,69.64928952981563
+Adaptive Mean,"block=19, C=3",ANOVA F,70.76509557787787
+Adaptive Mean,"block=19, C=4",ANOVA F,71.06087765405441
+Adaptive Mean,"block=19, C=5",ANOVA F,70.7385326448806
+Adaptive Mean,"block=21, C=1",ANOVA F,68.51141767198172
+Adaptive Mean,"block=21, C=2",ANOVA F,70.41625071803972
+Adaptive Mean,"block=21, C=3",ANOVA F,71.44840849747041
+Adaptive Mean,"block=21, C=4",ANOVA F,72.05320917314539
+Adaptive Mean,"block=21, C=5",ANOVA F,71.88171908481496
+Adaptive Mean,"block=25, C=1",ANOVA F,69.55757295340557
+Adaptive Mean,"block=25, C=2",ANOVA F,71.46990622748979
+Adaptive Mean,"block=25, C=3",ANOVA F,72.50982468632797
+Adaptive Mean,"block=25, C=4",ANOVA F,73.2737051113947
+Adaptive Mean,"block=25, C=5",ANOVA F,73.20382297436016
+Adaptive Mean,"block=29, C=1",ANOVA F,70.04382970108652
+Adaptive Mean,"block=29, C=2",ANOVA F,71.58901457706672
+Adaptive Mean,"block=29, C=3",ANOVA F,72.77888217644877
+Adaptive Mean,"block=29, C=4",ANOVA F,73.37381689749212
+Adaptive Mean,"block=29, C=5",ANOVA F,73.77675436105268
+Adaptive Mean,"block=33, C=1",ANOVA F,70.628885301108
+Adaptive Mean,"block=33, C=2",ANOVA F,71.72563995014707
+Adaptive Mean,"block=33, C=3",ANOVA F,72.70177569205718
+Adaptive Mean,"block=33, C=4",ANOVA F,73.4470427244677
+Adaptive Mean,"block=33, C=5",ANOVA F,73.95350759887005
+Adaptive Mean,"block=37, C=1",ANOVA F,71.05405492608628
+Adaptive Mean,"block=37, C=2",ANOVA F,72.17717176730154
+Adaptive Mean,"block=37, C=3",ANOVA F,73.10096290328649
+Adaptive Mean,"block=37, C=4",ANOVA F,73.55957447500612
+Adaptive Mean,"block=37, C=5",ANOVA F,73.95032298935176
+Adaptive Gaussian,"block=25, C=1",ANOVA F,63.77895162913939
+Adaptive Gaussian,"block=25, C=2",ANOVA F,66.52967845205784
+Adaptive Gaussian,"block=25, C=3",ANOVA F,67.15083282054475
+Adaptive Gaussian,"block=25, C=4",ANOVA F,67.19393943862035
+Adaptive Gaussian,"block=25, C=5",ANOVA F,66.28868049959797
+Adaptive Gaussian,"block=29, C=1",ANOVA F,65.42963202686785
+Adaptive Gaussian,"block=29, C=2",ANOVA F,67.67812522829077
+Adaptive Gaussian,"block=29, C=3",ANOVA F,68.38584223248388
+Adaptive Gaussian,"block=29, C=4",ANOVA F,68.47099812405095
+Adaptive Gaussian,"block=29, C=5",ANOVA F,68.05844037619569
+Adaptive Gaussian,"block=33, C=1",ANOVA F,66.64928818998726
+Adaptive Gaussian,"block=33, C=2",ANOVA F,69.03447730392844
+Adaptive Gaussian,"block=33, C=3",ANOVA F,69.9680653796724
+Adaptive Gaussian,"block=33, C=4",ANOVA F,69.63541907163581
+Adaptive Gaussian,"block=33, C=5",ANOVA F,68.97356935878196
+Adaptive Gaussian,"block=37, C=1",ANOVA F,67.70712077552155
+Adaptive Gaussian,"block=37, C=2",ANOVA F,70.0329235920444
+Adaptive Gaussian,"block=37, C=3",ANOVA F,70.79927178794817
+Adaptive Gaussian,"block=37, C=4",ANOVA F,70.73591434615423
+Adaptive Gaussian,"block=37, C=5",ANOVA F,70.35243251614092
+Adaptive Gaussian,"block=41, C=1",ANOVA F,68.53390314958902
+Adaptive Gaussian,"block=41, C=2",ANOVA F,70.55223463163561
+Adaptive Gaussian,"block=41, C=3",ANOVA F,71.52251522561791
+Adaptive Gaussian,"block=41, C=4",ANOVA F,71.96510612926082
+Adaptive Gaussian,"block=41, C=5",ANOVA F,71.59120919718323
+Adaptive Gaussian,"block=45, C=1",ANOVA F,69.05641830504685
+Adaptive Gaussian,"block=45, C=2",ANOVA F,71.07767163333598
+Adaptive Gaussian,"block=45, C=3",ANOVA F,72.37194351178913
+Adaptive Gaussian,"block=45, C=4",ANOVA F,72.61788574473465
+Adaptive Gaussian,"block=45, C=5",ANOVA F,72.64820686581874
+Adaptive Gaussian,"block=49, C=1",ANOVA F,69.70091382345223
+Adaptive Gaussian,"block=49, C=2",ANOVA F,71.49763761440813
+Adaptive Gaussian,"block=49, C=3",ANOVA F,72.66271834005197
+Adaptive Gaussian,"block=49, C=4",ANOVA F,73.17468814042715
+Adaptive Gaussian,"block=49, C=5",ANOVA F,73.2359091195626
+Fuzzy C-Means,m=1.2,ANOVA F,86.60758627000202
+Fuzzy C-Means,m=1.5,ANOVA F,86.55908371495313
+Fuzzy C-Means,m=2.0,ANOVA F,85.72733480250648
+Fuzzy C-Means,m=2.5,ANOVA F,84.21477022020115
+Fuzzy C-Means,m=3.0,ANOVA F,83.32345676339399
+Fuzzy C-Means,m=3.5,ANOVA F,82.29027938752458
+Fuzzy C-Means,m=4.0,ANOVA F,82.12938415131539
+Fuzzy C-Means,m=5.0,ANOVA F,82.67786830283445

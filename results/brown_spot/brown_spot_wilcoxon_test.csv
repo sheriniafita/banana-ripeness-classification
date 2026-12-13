@@ -1,0 +1,6 @@
+comparison_method,mean_IoU_difference,p_value,significant_(p<0.01)
+Global Otsu,0.175,0.0005855560302734375,True
+Local Otsu,0.187,1.33514404296875e-05,True
+Adaptive Mean,0.292,1.9073486328125e-06,True
+Adaptive Gaussian,0.311,1.9073486328125e-06,True
+Fuzzy C-Means,0.277,9.5367431640625e-06,True

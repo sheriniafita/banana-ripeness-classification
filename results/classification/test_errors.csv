@@ -1,0 +1,15 @@
+file,actual,predicted,confidence
+musa-acuminata-unripe-62315362-2653-11ec-849a-d8c4975e38aa-Copy_jpg.rf.09f1e529188d4bb1e7c915bc05f855f8.jpg,rotten,unripe,0.9986422334605833
+musa-acuminata-unripe-80537a17-1d0a-11ec-8c67-d8c4975e38aa-1-_jpg.rf.2684189a853e276d2cd03ca52ddf1684.jpg,rotten,unripe,0.9606739612069828
+musa-acuminata-banana-edf41265-394a-11ec-918b-d8c4975e38aa_jpg.rf.1d8dfee649c2c1037a190f8839cf413c.jpg,ripe,rotten,0.8478048598595471
+musa-acuminata-unripe-86526c32-1d0a-11ec-9731-d8c4975e38aa_jpg.rf.207e1a7ea01a5334d4b6386d6a4765d3.jpg,unripe,rotten,0.8269752959560672
+musa-acuminata-overripe-9be26ec9-1d0a-11ec-a958-d8c4975e38aa_jpg.rf.6d15734b13a6fda73ca49e29287f9eab.jpg,overripe,ripe,0.8177714909830943
+musa-acuminata-unripe-5fadcdd9-2653-11ec-a703-d8c4975e38aa-Copy_jpg.rf.3a903a9a4a3a1219b7adf0a0307f208f.jpg,unripe,rotten,0.7736452210162966
+musa-acuminata-rotten-8134d8f4-2653-11ec-ae58-d8c4975e38aa_jpg.rf.9a7a6413188df3b4d71c644351014ac2.jpg,rotten,overripe,0.7248059479590805
+musa-acuminata-overripe-9bf0bbae-1d0a-11ec-b453-d8c4975e38aa_jpg.rf.e2ec0a4fe8de7cb3c43e7ae8275f3be0.jpg,overripe,ripe,0.6136184271778826
+musa-acuminata-banana-c4bab72b-394a-11ec-99c6-d8c4975e38aa_jpg.rf.f134709f6375ea5b01c3eb352704bb53.jpg,ripe,rotten,0.5765118910954483
+musa-acuminata-rotten-8f16dca5-2653-11ec-a030-d8c4975e38aa_jpg.rf.0ce7800d1c7322622f7a18e3166f572a.jpg,rotten,ripe,0.5760477434041572
+musa-acuminata-overripe-74d28e6f-2653-11ec-a1c3-d8c4975e38aa_jpg.rf.c494b2c758d1430121a55d0607fd5f29.jpg,overripe,ripe,0.5679393070074652
+musa-acuminata-ripe-73506fb8-2653-11ec-af29-d8c4975e38aa_jpg.rf.72303a37bc73c46731a09f792e30020b.jpg,ripe,rotten,0.5386198889993112
+musa-acuminata-overripe-750bc0a8-2653-11ec-ba0b-d8c4975e38aa_jpg.rf.7d1c7576786e3ea0ef6c140193a65c2c.jpg,overripe,ripe,0.5081909649708913
+musa-acuminata-unripe-5fb755f0-2653-11ec-b705-d8c4975e38aa-Copy_jpg.rf.3e0b57940a36e3cc91723b6ce4d9b466.jpg,unripe,rotten,0.5015939066017395

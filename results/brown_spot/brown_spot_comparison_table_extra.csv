@@ -1,0 +1,7 @@
+,bsr_difference,images_won_by_pixel_rf
+Global Otsu,-0.117 ± 0.268,17
+Local Otsu,-0.202 ± 0.187,18
+Adaptive Mean,-0.314 ± 0.185,20
+Adaptive Gaussian,-0.329 ± 0.187,20
+Fuzzy C-Means,-0.303 ± 0.193,18
+Pixel RF (LOIO),+0.015 ± 0.224,-

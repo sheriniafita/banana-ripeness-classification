@@ -1,0 +1,5 @@
+,predicted unripe,predicted ripe,predicted overripe,predicted rotten
+actual unripe,107,0,0,3
+actual ripe,0,151,0,3
+actual overripe,0,4,109,0
+actual rotten,2,1,1,181
